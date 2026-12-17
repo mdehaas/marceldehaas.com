@@ -8,22 +8,12 @@ author = "Marcel de Haas"
   changeFreq = 'monthly'
 +++
 
-## My Role at Ydentic powered by AvePoint
+## Making technology work smarter
 
-As a Principal Consultant, I support partners in implementing [Ydentic](https://ydentic.com) and unlocking its full potential. My goal is to give partners more time to focus on complex challenges by streamlining and optimizing their core processes. I also help establish HR integrations and work on onboarding partners into the [AvePoint](https://avepoint.com/) [Elements](https://www.avepoint.com/products/elements) platform, ensuring they can use it more intelligently and effectively.
+I've always been fascinated by technology, but what interests me most isn't necessarily what technology can do. It's how we can use it to make things simpler, more efficient, and more reliable. Over the years, I've worked in different areas of IT, developing a strong background in managed services, Microsoft technologies, identity management, and automation. That experience has taught me that even the most sophisticated solution has little value if it's difficult to manage, doesn't fit the way people work, or creates more problems than it solves. Today, as a Strategic Consultant, I focus on bridging that gap between technical possibilities and everyday reality.
 
-## Focus on User Management and Baselines
+A significant part of my work revolves around **identity and access management, automation, and hybrid cloud environments**. I help organizations connect their HR processes with Active Directory, Microsoft Entra ID, and Microsoft 365, turning what used to be repetitive administrative tasks into automated, predictable processes. But getting systems to communicate is only part of the challenge. The real work lies in understanding how an organization operates, translating those processes into reliable technical solutions, and making sure everything behaves as expected, including when something goes wrong. I pay particular attention to security, permissions, and the safeguards needed to prevent automation from causing unintended consequences. For me, successful automation isn't just about saving time. It's about creating something people can trust.
 
-My specialization lies in user lifecycle management – from joiners and movers to leavers – with a strong focus on bringing access management as close to the end user as possible. In addition, I contribute to the development of Baselines, an approach that enables Managed Service Providers (MSPs) to quickly identify gaps in their promised service delivery. This gives partners instant insight into areas for improvement.
+What I enjoy most is **getting to the bottom of complex problems**. I'm naturally curious about how things work beneath the surface, and I'm rarely satisfied with fixing a symptom without understanding its cause. This often takes me beyond traditional consultancy and into solution architecture, technical investigations, security assessments, and product improvement. Working closely with software developers and product teams, I use practical experience to identify limitations, challenge assumptions, and suggest improvements that make technology more useful and easier to manage. I've contributed to improving identity management platforms, strengthening security in hybrid environments, developing safer HR integrations, and creating technical guidance that helps others implement and maintain these solutions. Just as importantly, I enjoy sharing knowledge and helping other IT professionals become more confident and independent in their work.
 
-## Proud of Our Knowledge and Solutions
-
-What I am most proud of is how Ydentic has built deep expertise around the entire user journey within organizations. We combine these insights with technical solutions that reduce the workload for MSPs while simultaneously raising the quality of their services. This empowers our partners to focus on the challenges that truly matter.
-
-## Collaboration in a Strong Team
-
-At Ydentic, we work closely across developers, engineers, project management, and customer success. With short communication lines and extensive knowledge of the underlying platforms, we can respond quickly and provide partners with exactly what they need. This strong blend of expertise and teamwork allows us to deliver real impact at every level.
-
-## Experience and Drive
-
-With over 14 years of experience at the Netherlands’ leading MSP, I bring a wealth of knowledge in standardization, automation, self-service, and security. Today, I use that experience to help Ydentic powered by AvePoint partners grow and professionalize. Ultimately, my drive is to leverage technology in smarter ways to help organizations move forward.
+I believe good technology should be **powerful without being unnecessarily complicated**. That doesn't mean every problem has a simple solution, but it does mean we should question complexity rather than accept it. I tend to look at the bigger picture, consider what might go wrong, and challenge approaches that seem inefficient or unnecessarily risky. Sometimes that means suggesting a different architecture, sometimes it means improving an existing process, and sometimes it means being honest that a particular solution simply isn't the right fit. Ultimately, what motivates me is turning complicated technical challenges into practical, secure, and sustainable solutions that make life easier for the people who depend on them.
